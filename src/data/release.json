@@ -1,0 +1,49 @@
+{
+  "tag": "v0.24.3",
+  "date": "2026-12-09",
+  "url": "https://github.com/xo/iv/releases/tag/v0.24.3",
+  "assets": [
+    {
+      "name": "iv-0.24.3-linux-amd64.tar.bz2",
+      "os": "linux",
+      "arch": "amd64",
+      "size": 53357213,
+      "url": "https://github.com/xo/iv/releases/download/v0.24.3/iv-0.24.3-linux-amd64.tar.bz2"
+    },
+    {
+      "name": "iv-0.24.3-linux-arm64.tar.bz2",
+      "os": "linux",
+      "arch": "arm64",
+      "size": 49771205,
+      "url": "https://github.com/xo/iv/releases/download/v0.24.3/iv-0.24.3-linux-arm64.tar.bz2"
+    },
+    {
+      "name": "iv-0.24.3-darwin-amd64.tar.bz2",
+      "os": "darwin",
+      "arch": "amd64",
+      "size": 53241575,
+      "url": "https://github.com/xo/iv/releases/download/v0.24.3/iv-0.24.3-darwin-amd64.tar.bz2"
+    },
+    {
+      "name": "iv-0.24.3-darwin-arm64.tar.bz2",
+      "os": "darwin",
+      "arch": "arm64",
+      "size": 50659116,
+      "url": "https://github.com/xo/iv/releases/download/v0.24.3/iv-0.24.3-darwin-arm64.tar.bz2"
+    },
+    {
+      "name": "iv-0.24.3-darwin-universal.tar.bz2",
+      "os": "darwin",
+      "arch": "universal",
+      "size": 103896378,
+      "url": "https://github.com/xo/iv/releases/download/v0.24.3/iv-0.24.3-darwin-universal.tar.bz2"
+    },
+    {
+      "name": "iv-0.24.3-windows-amd64.zip",
+      "os": "windows",
+      "arch": "amd64",
+      "size": 56852544,
+      "url": "https://github.com/xo/iv/releases/download/v0.24.3/iv-0.24.3-windows-amd64.zip"
+    }
+  ]
+}

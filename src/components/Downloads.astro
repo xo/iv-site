@@ -1,0 +1,41 @@
+---
+// The table of the files of the latest release of iv. The data is in src/data/release.json,
+// which `pnpm run release` makes from the releases of xo/iv (D3).
+import release from "../data/release.json";
+
+function size(bytes: number): string {
+  return bytes >= 1048576
+    ? (bytes / 1048576).toFixed(1) + " MiB"
+    : Math.round(bytes / 1024) + " KiB";
+}
+const names: Record<string, string> = { darwin: "macOS", linux: "Linux", windows: "Windows" };
+---
+
+<p>
+  The latest release is <a href={release.url}>{release.tag}</a>, of {release.date}.
+</p>
+<table>
+  <thead>
+    <tr>
+      <th>System</th>
+      <th>Architecture</th>
+      <th>File</th>
+      <th>Size</th>
+    </tr>
+  </thead>
+  <tbody>
+    {release.assets.map((a) => (
+      <tr>
+        <td>{names[a.os] ?? a.os}</td>
+        <td>{a.arch}</td>
+        <td>
+          <a href={a.url}>{a.name}</a>
+        </td>
+        <td>{size(a.size)}</td>
+      </tr>
+    ))}
+  </tbody>
+</table>
+<p>
+  Each file has a SHA-256 checksum on the <a href={release.url}>page of the release</a>.
+</p>

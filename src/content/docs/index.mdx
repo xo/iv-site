@@ -1,0 +1,47 @@
+---
+title: "iv, a command-line image viewer"
+description: "iv is a command-line image viewer. It draws images, vector graphics, diagrams, documents, ebooks, fonts, video frames and the cover art of audio files in the terminal, with the Kitty, iTerm or Sixel graphics protocol."
+template: splash
+hero:
+  title: iv
+  tagline: Draw images, documents, diagrams and video in the terminal.
+  actions:
+    - text: Install iv
+      link: /start/install/
+      icon: right-arrow
+    - text: View on GitHub
+      link: https://github.com/xo/iv
+      icon: external
+      variant: minimal
+---
+
+`iv` is a command-line image viewer. It draws images in the terminal with the [Kitty](https://sw.kovidgoyal.net/kitty/graphics-protocol/), [iTerm](https://iterm2.com/documentation-images.html) or [Sixel](https://saitoha.github.io/libsixel/) graphics protocol. It also draws vector graphics, diagrams, documents, ebooks, fonts, video frames and the cover art of audio files, and it can write the result to a file.
+
+```sh
+$ iv photo.jpg report.docx diagram.mmd
+```
+
+`iv` finds the protocol of the terminal by asking the terminal, so it works over SSH and in tmux. [Are We Sixel Yet?](https://www.arewesixelyet.com) lists the terminals that draw graphics.
+
+## Screenshots
+
+These are screenshots of `iv` in [Ghostty](https://ghostty.org) 1.4.
+
+<div class="shots">
+<figure><img src="/screenshots/photo.png" alt="A photograph, drawn in the terminal" width="640" /><figcaption>A png image</figcaption></figure>
+<figure><img src="/screenshots/svg.png" alt="A map in SVG, drawn in the terminal" width="640" /><figcaption>An SVG map</figcaption></figure>
+<figure><img src="/screenshots/mermaid.png" alt="A Mermaid flowchart, drawn in the terminal" width="640" /><figcaption>A Mermaid flowchart</figcaption></figure>
+<figure><img src="/screenshots/chart.png" alt="A Vega-Lite chart, drawn in the terminal" width="640" /><figcaption>A Vega-Lite chart</figcaption></figure>
+<figure><img src="/screenshots/markdown.png" alt="A Markdown document, drawn in the terminal" width="640" /><figcaption>A Markdown document</figcaption></figure>
+<figure><img src="/screenshots/docx.png" alt="A Word document, drawn in the terminal" width="640" /><figcaption>A Word document</figcaption></figure>
+<figure><img src="/screenshots/font.png" alt="A font preview, drawn in the terminal" width="640" /><figcaption>A font preview</figcaption></figure>
+<figure><img src="/screenshots/wifi.png" alt="The QR code of a WIFI code, drawn in the terminal" width="640" /><figcaption>The QR code of a WIFI code</figcaption></figure>
+</div>
+
+## Where to go next
+
+- [Install iv](/start/install/) from a release, with Homebrew, from the AUR or with Go.
+- [Use iv](/start/using/) to draw a file, a web page or a QR code, and to write a file.
+- See every [format](/reference/formats/) that `iv` draws.
+- [Build iv](/project/building/) from source, or read how [fast](/project/performance/) it is.
+

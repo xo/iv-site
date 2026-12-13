@@ -1,0 +1,53 @@
+---
+// Starlight's head, with the structured data of the page for search engines (D5): the home page
+// is a SoftwareApplication, and the other pages are a TechArticle.
+import Default from "@astrojs/starlight/components/Head.astro";
+import release from "../data/release.json";
+
+const site = Astro.site ?? new URL("https://iv.xoxo.sh");
+const url = new URL(Astro.url.pathname, site).href;
+const route = Astro.locals.starlightRoute;
+const title = route.entry.data.title;
+const description = route.entry.data.description ?? "";
+const home = Astro.url.pathname === "/";
+const data = home
+  ? {
+      "@context": "https://schema.org",
+      "@type": "SoftwareApplication",
+      name: "iv",
+      description,
+      url,
+      applicationCategory: "MultimediaApplication",
+      operatingSystem: "Linux, macOS, Windows",
+      codeRepository: "https://github.com/xo/iv",
+      downloadUrl: release.url,
+      softwareVersion: release.tag.replace(/^v/, ""),
+      license: "https://opensource.org/license/mit",
+      image: new URL("/og.png", site).href,
+    }
+  : {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "TechArticle",
+          headline: title,
+          description,
+          url,
+          about: { "@type": "SoftwareApplication", name: "iv", url: site.href },
+          image: new URL("/og.png", site).href,
+        },
+        {
+          "@type": "BreadcrumbList",
+          itemListElement: [
+            { "@type": "ListItem", position: 1, name: "iv", item: site.href },
+            { "@type": "ListItem", position: 2, name: title, item: url },
+          ],
+        },
+      ],
+    };
+---
+
+<Default>
+  <slot />
+</Default>
+<script type="application/ld+json" is:inline set:html={JSON.stringify(data)} />
