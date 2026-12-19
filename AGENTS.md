@@ -41,7 +41,7 @@ A document that is not in this table does not exist. If you find one, either add
 4. The pages load nothing from another host: no font, script, style, image or analytics. A link that a reader follows is fine. `scripts/check-dist.mjs` checks the
    built site (D4).
 
-5. A page says only what is true now. Do not write the commands of the apt or RPM repositories until a package is published there (D7).
+5. A page says only what is true now. Do not write a command for a package or a repository that does not exist yet (D7).
 
 6. The repository root holds the documents `README.md`, `AGENTS.md`, `CLAUDE.md` and `CONTRIBUTING.md`, and the file `LICENSE`. Every other document goes under `docs/` (D1).
 

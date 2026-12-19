@@ -18,7 +18,6 @@ export default defineConfig({
         "A command-line image viewer that draws images, vector graphics, diagrams, documents, ebooks, fonts and video frames in the terminal.",
       favicon: "/favicon.svg",
       social: [{ icon: "github", label: "GitHub", href: "https://github.com/xo/iv" }],
-      editLink: { baseUrl: "https://github.com/xo/iv-site/edit/main/" },
       customCss: ["./src/styles/site.css"],
       components: { Head: "./src/components/Head.astro" },
       head: [

@@ -16,3 +16,4 @@ A new decision gets the next number and a file of its own, named `D<nnn>-<title>
 | [D5](D005-the-site-is-made-to-be-found.md)                                                    | The site is made to be found                                                          | Decided |
 | [D6](D006-the-site-is-at-https-iv-xoxo-sh-on-github-pages.md)                                 | The site is at https://iv.xoxo.sh on GitHub Pages                                     | Decided |
 | [D7](D007-the-install-page-does-not-name-the-apt-and-rpm-commands-before-a-package-exists.md) | The install page waits for the first package before it names the apt and RPM commands | Decided |
+| [D8](D008-every-page-has-the-sidebar-and-the-same-columns.md)                                 | Every page has the sidebar and the same columns                                       | Decided |

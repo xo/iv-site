@@ -1,6 +1,9 @@
-/* The colors of the site. iv has no logo yet (W4), so the accent is a teal. */
+/* The colors of the site. iv has no logo yet (W4), so the accent is a teal.
+   The content is 50rem wide on every page, and the table of contents at the
+   right is --iv-toc-width wide (D8). */
 :root {
-  --sl-content-width: 56rem;
+  --sl-content-width: 50rem;
+  --iv-toc-width: 14rem;
   --sl-color-accent-low: #0e2f3a;
   --sl-color-accent: #2aa6c4;
   --sl-color-accent-high: #c6ebf5;
@@ -34,4 +37,71 @@
   color: var(--sl-color-gray-3);
   font-size: var(--sl-text-sm);
   text-align: center;
+}
+
+/* The hero of the home page. iv has no logo yet (W4), so the hero holds only
+   the title, the tagline and the buttons, in one column at the left edge of
+   the content (D8). */
+@media (min-width: 50rem) {
+  .hero {
+    grid-template-columns: 100%;
+    gap: 1.5rem;
+    padding-block: 2rem 1.5rem;
+  }
+}
+
+/* The bar "On this page", which shows until the table of contents at the
+   right has room, at 72rem. It is lower than the 3rem of Starlight. */
+@media (max-width: 71.99rem) {
+  :root {
+    --sl-mobile-toc-height: 2.375rem;
+  }
+
+  mobile-starlight-toc summary {
+    padding-block: 0.25rem;
+  }
+
+  mobile-starlight-toc .toggle {
+    padding-block: 0.3rem;
+  }
+}
+
+/* The columns of a page (D8). The table of contents at the right is
+   --iv-toc-width wide, and the content is in the middle of the space between
+   the two sidebars. A page with no table of contents, which is only the home
+   page, keeps the same columns and leaves the place of the table empty, so
+   that the content and the search box do not move between pages.
+   --__toc-width and --__main-column-fr are variables of the header of
+   Starlight, which places the search box at the left edge of the content
+   with them. */
+@media (min-width: 50rem) {
+  :root:not([data-has-toc]) {
+    --__toc-width: initial;
+  }
+}
+
+@media (min-width: 72rem) {
+  .right-sidebar-container {
+    width: var(--iv-toc-width);
+  }
+
+  .right-sidebar-panel .sl-container {
+    width: calc(var(--iv-toc-width) - 2 * var(--sl-sidebar-pad-x));
+    max-width: none;
+  }
+
+  :root[data-has-sidebar] .main-pane {
+    --sl-content-margin-inline: auto;
+    width: calc(100% - var(--iv-toc-width));
+  }
+
+  .header {
+    --__main-column-fr: calc(
+      (
+          100% + var(--__sidebar-pad, 0rem) - var(--iv-toc-width) -
+            var(--sl-content-inline-start, 0rem) - var(--sl-content-width)
+        ) /
+        2
+    );
+  }
 }

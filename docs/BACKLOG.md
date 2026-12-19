@@ -10,5 +10,5 @@ When an item is done, change its status to "Done" and keep the line.
 | W2  | Turn on "Enforce HTTPS" when the certificate of `iv.xoxo.sh` is ready                                                | Open   |
 | W3  | Run `pnpm run release` after each release of iv, or make the release workflow of iv do it                            | Open   |
 | W4  | Add a logo of iv to the home page and the picture for social networks                                                | Open   |
-| W5  | Write the commands for `apt.xoxo.sh` and `rpm.xoxo.sh` on the install page, when the first package is published (D7) | Open   |
+| W5  | Write the commands for `apt.xoxo.sh` and `rpm.xoxo.sh` on the install page, when the first package is published (D7) | Done   |
 | W6  | Decide how the pages follow the README of `xo/iv` when it changes                                                    | Open   |
